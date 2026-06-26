@@ -1,0 +1,38 @@
+#chappal {
+  position: absolute;
+  font-size: 80px; /* Maps to width/height visually */
+  width: 80px;
+  height: 80px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  filter: drop-shadow(5px 5px 5px rgba(0,0,0,0.5));
+  will-change: transform;
+  z-index: 10;
+}
+
+/* Tiny "Nike" Swoosh pseudo-element for identifying the real one */
+#chappal::after {
+  content: '✔';
+  position: absolute;
+  font-size: 12px;
+  color: white;
+  bottom: 10px;
+  right: 15px;
+  opacity: 0.8;
+  pointer-events: none;
+}
+
+.ghost {
+  position: absolute;
+  font-size: 80px;
+  width: 80px;
+  height: 80px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 0.4;
+  filter: grayscale(100%);
+  z-index: 8;
+  will-change: transform;
+}

@@ -1,0 +1,7 @@
+[
+  {"minMisses": 0, "maxMisses": 0, "text": "Perfect accuracy? Warden suspects you're using macros."},
+  {"minMisses": 1, "maxMisses": 5, "text": "Not terrible, but still got slapped a few times."},
+  {"minMisses": 6, "maxMisses": 15, "text": "Your hand-eye coordination is a tragedy."},
+  {"minMisses": 16, "maxMisses": 30, "text": "Did you play with your elbows?"},
+  {"minMisses": 31, "maxMisses": 999, "text": "Stormtrooper academy called. They want their recruit back."}
+]

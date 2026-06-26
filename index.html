@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Click the Moving Chappal</title>
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/ui.css">
+  <link rel="stylesheet" href="css/chappal.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+  
+  <div id="start-overlay" class="overlay">
+    <h1>🩴 CLICK THE CHAPPAL</h1>
+    <p>Catch it before time runs out. Miss, and face the consequences.</p>
+    <button id="start-btn">START GAME</button>
+  </div>
+
+  <div id="game-container">
+    <div id="scoreboard">
+      <span>Score: <span id="score">0</span></span>
+      <span>High Score: <span id="high-score">0</span></span>
+    </div>
+
+    <div id="chappal">🩴</div>
+    
+    <div id="ghost-container"></div>
+    <div id="trap-container"></div>
+    <div id="taunt-container"></div>
+
+    <div id="timer-bar"><div id="timer-fill"></div></div>
+
+    <div id="flash-overlay"></div>
+
+    <div id="game-over-overlay" class="overlay hidden">
+      <h1>GAME OVER</h1>
+      <h2>Score: <span id="final-score">0</span></h2>
+      <p id="roast-text">You are a disappointment.</p>
+      <button id="show-replay-btn">View Fail Montage</button>
+      <button id="restart-btn">Try Again</button>
+    </div>
+
+    <div id="replay-overlay" class="overlay hidden">
+      <h2>FAIL MONTAGE</h2>
+      <p id="replay-roast"></p>
+      <canvas id="replay-canvas"></canvas>
+      <button id="close-replay-btn">Continue</button>
+    </div>
+  </div>
+
+  <script src="js/utils.js"></script>
+  <script src="js/state.js"></script>
+  <script src="js/audioManager.js"></script>
+  <script src="js/chappal.js"></script>
+  <script src="js/ghostManager.js"></script>
+  <script src="js/trapManager.js"></script>
+  <script src="js/flashbangManager.js"></script>
+  <script src="js/replaySystem.js"></script>
+  <script src="js/tauntSystem.js"></script>
+  <script src="js/gameLoop.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

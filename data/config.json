@@ -1,0 +1,14 @@
+{
+  "initialSpeed": 3,
+  "speedIncrement": 0.5,
+  "initialTime": 10,
+  "timeRefill": 2,
+  "shrinkFactor": 0.95,
+  "ghostSpawnScores": [10, 20, 30, 50, 75],
+  "flashIntervalMin": 15000,
+  "flashIntervalMax": 30000,
+  "panicDistance": 100,
+  "panicCooldown": 5000,
+  "trapIntervalMin": 8000,
+  "trapIntervalMax": 12000
+}

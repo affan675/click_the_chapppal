@@ -1,0 +1,64 @@
+# ==============================
+#  Node.js / npm (if you add build tools later)
+# ==============================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# ==============================
+#  Build / generated outputs
+# ==============================
+dist/
+build/
+*.min.css
+*.min.js
+
+# ==============================
+#  IDE / Editor files
+# ==============================
+.vscode/
+.idea/
+*.iml
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ==============================
+#  Environment & secrets
+# ==============================
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# ==============================
+#  Logs & temporary files
+# ==============================
+*.log
+*.tmp
+*.bak
+.cache/
+
+# ==============================
+#  Project‑specific generated / user data
+# ==============================
+# If you ever generate history files or exports locally:
+data/history.user.json
+exports/
+screenshots/
+*.png      # unless you commit default stamps/backgrounds – adjust as needed
+*.jpg
+*.jpeg
+
+# ==============================
+#  OS junk
+# ==============================
+Thumbs.db
+.DS_Store
+._*
